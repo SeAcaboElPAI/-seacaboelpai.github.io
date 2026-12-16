@@ -5,7 +5,6 @@
      Arquitectura SEO Optimizada para Rastreo e Indexación Prioritaria
      ========================================================================== -->
 <urlset xmlns="http://sitemaps.org"
-        xmlns:image="http://google.com"
         xmlns:xsi="http://w3.org"
         xsi:schemaLocation="http://sitemaps.org
                             http://sitemaps.org">
@@ -13,7 +12,7 @@
   <!-- Página Principal y Manifiesto Fundacional -->
   <url>
     <loc>https://github.io</loc>
-    <lastmod>2026-12-16T18:08:00+00:00</lastmod>
+    <lastmod>2026-12-16T18:11:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
