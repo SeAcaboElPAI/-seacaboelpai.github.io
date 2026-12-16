@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!-- ==========================================================================
+     MAPA DEL SITIO OFICIAL (SITEMAP XML)
+     Movimiento Ciudadano Independiente: SAEP — Se Acabó El PAI
+     Arquitectura SEO Optimizada para Rastreo e Indexación Prioritaria
+     ========================================================================== -->
+<urlset xmlns="http://sitemaps.org"
+        xmlns:image="http://google.com"
+        xmlns:xsi="http://w3.org"
+        xsi:schemaLocation="http://sitemaps.org
+                            http://sitemaps.org">
+
+  <!-- Página Principal y Manifiesto Fundacional -->
   <url>
-    <loc>https://seacaboelpai.github.io/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://github.io</loc>
+    <lastmod>2026-12-16T18:08:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-  <url>
-    <loc>https://seacaboelpai.github.io/privacidad.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+
 </urlset>
