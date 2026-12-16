@@ -1,0 +1,17 @@
+{
+  "name": "SAEP — Se Acabó El PAI",
+  "short_name": "SAEP",
+  "description": "Movimiento ciudadano e independiente para exigir la eliminación definitiva del PAI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#b82925",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
