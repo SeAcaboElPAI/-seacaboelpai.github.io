@@ -1,4 +1,46 @@
+# ==============================================================================
+# PROTOCOLO DE EXCLUSIÓN Y DIRECTIVAS DE RASTREO (ROBOTS.TXT — RFC 9309)
+# Entidad: Movimiento Ciudadano Independiente SAEP — Se Acabó El PAI
+# Dominio Oficial: https://seacaboelpai.github.io/-seacaboelpai.github.io/
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. DIRECTIVA GLOBAL PARA TODOS LOS MOTORES DE BÚSQUEDA
+# ------------------------------------------------------------------------------
 User-agent: *
 Allow: /
+Allow: /-seacaboelpai.github.io/
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /temp/
+Disallow: /*?*
 
-Sitemap: https://seacaboelpai.github.io/sitemap.xml
+# ------------------------------------------------------------------------------
+# 2. PRIORIDAD DE RASTREO PARA MOTORES PRINCIPALES
+# ------------------------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# ------------------------------------------------------------------------------
+# 3. RASTREADORES DE VISTA PREVIA EN REDES SOCIALES (TARJETAS ENRIQUECIDAS)
+# ------------------------------------------------------------------------------
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+# ------------------------------------------------------------------------------
+# 4. MAPA DEL SITIO XML OFICIAL (INDEXACIÓN PRIORITARIA)
+# ------------------------------------------------------------------------------
+Sitemap: https://seacaboelpai.github.io/-seacaboelpai.github.io/sitemap.xml
+
