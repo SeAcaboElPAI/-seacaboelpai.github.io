@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://seacaboelpai.github.io/seacaboelpai/galeria.html</loc>
+    <image:image>
+      <image:loc>https://seacaboelpai.github.io/seacaboelpai/imagenes/se-acabo-el-pai-logo.png</image:loc>
+      <image:title>Se acabó el PAI</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seacaboelpai.github.io/seacaboelpai/imagenes/se-acabo-el-pai-blanco.png</image:loc>
+      <image:title>Se acabó el PAI - Ardilla</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seacaboelpai.github.io/seacaboelpai/imagenes/se-acabo-el-pai-prohibido.png</image:loc>
+      <image:title>Se acabó el PAI - Prohibido PAI</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seacaboelpai.github.io/seacaboelpai/imagenes/fuera-el-pai-se-acabo-el-pai.png</image:loc>
+      <image:title>Fuera el PAI - Se acabó el PAI</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://seacaboelpai.github.io/seacaboelpai/imagenes/cartel-fuera-el-pai.png</image:loc>
+      <image:title>Cartel Fuera el PAI</image:title>
+    </image:image>
+  </url>
+</urlset>
